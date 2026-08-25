@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REALITYSYNC</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">
+      <span class="brand-rs">RS</span>
+      <div>
+        <h2>REALITYSYNC</h2>
+        <p class="tagline">BUILD • EVOLVE • SYNC</p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#" class="nav-item active">Home</a></li>
+      <li><a href="#" class="nav-item">Products <i class="fas fa-chevron-down"></i></a></li>
+      <li><a href="#" class="nav-item">About Us</a></li>
+      <li><a href="#" class="nav-item">Team</a></li>
+      <li><a href="#" class="nav-item">Roadmap</a></li>
+      <li><a href="#" class="nav-item">Contact</a></li>
+    </ul>
+    <button class="btn btn-purple" id="joinBtn">Join Our Journey</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <span class="badge">WE DON'T WAIT FOR THE FUTURE</span>
+      <h1>We build today.<br>For a <span>better tomorrow.</span></h1>
+      <p>REALITYSYNC is a student-driven startup creating interactive products that combine learning, technology, creativity and engagement.</p>
+      <div class="hero-buttons">
+        <button class="btn btn-purple icon-btn" id="exploreProductsBtn">Explore Our Products <i class="fas fa-arrow-right"></i></button>
+        <button class="btn btn-glass icon-btn" id="seeVisionBtn"><i class="fas fa-play"></i> See Our Vision</button>
+      </div>
+    </div>
+
+    <!-- 3D Card with Flowing Spheres & Gradient RS Logo -->
+    <div class="hero-card">
+      <div class="bubble bubble-1"></div>
+      <div class="bubble bubble-2"></div>
+      <div class="bubble bubble-3"></div>
+      <div class="bubble bubble-4"></div>
+      <div class="glass-square">
+        <div class="rs-logo-container">
+          <div class="rs-letters">
+            <span class="letter-r">R</span>
+            <span class="letter-s">S</span>
+          </div>
+          <h3 class="logo-subtext">REALITYSYNC</h3>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Products Section -->
+  <section class="products-section" id="products">
+    <span class="section-sub">OUR PRODUCTS</span>
+    <h2>Three products. One vision.</h2>
+    <div class="product-cards">
+      <!-- Sync Academy Card -->
+      <div class="card purple-theme product-card" data-title="Sync Academy">
+        <div class="icon-box"><i class="fas fa-graduation-cap"></i></div>
+        <h3>Sync Academy</h3>
+        <p>Unlock real skills. Track your growth. Prepare for the career you deserve.</p>
+        <div class="card-illustration">
+          <svg viewBox="0 0 100 60" class="card-svg">
+            <path d="M 10 50 L 50 10 L 90 50 Z" fill="rgba(167, 139, 250, 0.15)" stroke="#8a5cf6" stroke-width="1.5"/>
+            <rect x="35" y="30" width="30" height="20" fill="rgba(138, 92, 246, 0.2)"/>
+          </svg>
+        </div>
+        <a href="#" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <!-- CodeVerse Card -->
+      <div class="card blue-theme product-card" data-title="CodeVerse">
+        <div class="icon-box"><i class="fas fa-code"></i></div>
+        <h3>CodeVerse</h3>
+        <p>Learn programming the fun way. Practice, compete and level up.</p>
+        <div class="card-illustration">
+          <svg viewBox="0 0 100 60" class="card-svg">
+            <rect x="20" y="15" width="60" height="35" rx="5" fill="rgba(2, 132, 199, 0.1)" stroke="#0284c7" stroke-width="1.5"/>
+            <line x1="30" y1="25" x2="50" y2="25" stroke="#0284c7" stroke-width="2"/>
+            <line x1="30" y1="33" x2="65" y2="33" stroke="#0284c7" stroke-width="2"/>
+          </svg>
+        </div>
+        <a href="#" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <!-- Virtual Pet Card -->
+      <div class="card green-theme product-card" data-title="Virtual Pet">
+        <div class="icon-box"><i class="fas fa-paw"></i></div>
+        <h3>Virtual Pet</h3>
+        <p>Care, bond and grow with your own virtual companion.</p>
+        <div class="card-illustration">
+          <svg viewBox="0 0 100 60" class="card-svg">
+            <circle cx="50" cy="30" r="18" fill="rgba(22, 163, 74, 0.15)" stroke="#16a34a" stroke-width="1.5"/>
+            <circle cx="43" cy="26" r="2" fill="#16a34a"/>
+            <circle cx="57" cy="26" r="2" fill="#16a34a"/>
+          </svg>
+        </div>
+        <a href="#" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Built In Public Timeline Section -->
+  <section class="roadmap-section">
+    <span class="section-sub">BUILT IN PUBLIC</span>
+    <h2>Our journey of building and learning.</h2>
+    <div class="timeline-container">
+      <div class="timeline-line"></div>
+      <div class="timeline-step">
+        <div class="timeline-icon"><i class="fas fa-lightbulb"></i></div>
+        <h4>Ideas</h4>
+        <p>Exploring problems and opportunities</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-icon"><i class="fas fa-pencil-alt"></i></div>
+        <h4>Prototypes</h4>
+        <p>Designing and experimenting</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-icon"><i class="fas fa-code"></i></div>
+        <h4>Development</h4>
+        <p>Building with passion</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-icon"><i class="fas fa-flask"></i></div>
+        <h4>Testing</h4>
+        <p>Improving and refining</p>
+      </div>
+      <div class="timeline-step active-step">
+        <div class="timeline-icon"><i class="fas fa-rocket"></i></div>
+        <h4>Launch</h4>
+        <p>Delivering value to our users</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-icon"><i class="fas fa-user-friends"></i></div>
+        <h4>Community</h4>
+        <p>Listening, learning and growing together</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="brand-rs">RS</span>
+          <div>
+            <h2>REALITYSYNC</h2>
+            <p class="tagline">BUILD • EVOLVE • SYNC</p>
+          </div>
+        </div>
+        <p class="footer-desc">We are students building real products while learning and shaping our future.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Roadmap</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#" class="footer-wip" data-title="Sync Academy">Sync Academy</a></li>
+          <li><a href="#" class="footer-wip" data-title="CodeVerse">CodeVerse</a></li>
+          <li><a href="#" class="footer-wip" data-title="Virtual Pet">Virtual Pet</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Updates</a></li>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Community</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column newsletter">
+        <h4>Stay Updated</h4>
+        <p>Join our newsletter for the latest updates and progress.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 REALITYSYNC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal-box">
+      <span class="close-btn" id="closeLogin">&times;</span>
+      <h2>Welcome Back</h2>
+      <p>Log in to your REALITYSYNC account</p>
+      <form class="modal-form" id="loginForm">
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn btn-purple">Log In</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Work in Progress Modal -->
+  <div class="modal-overlay" id="wipModal">
+    <div class="modal-box wip-box">
+      <span class="close-btn" id="closeWip">&times;</span>
+      <i class="fas fa-tools wip-icon"></i>
+      <h2 id="wipTitle">Product</h2>
+      <p class="wip-status">Work is in progress 🚀</p>
+      <p>We are actively building this platform. Stay tuned for updates!</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
